@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+yolov8n.pt
+*.pth
+*.ckpt
+/reference_large_files/
+*.pt

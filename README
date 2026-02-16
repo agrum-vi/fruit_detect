@@ -1,0 +1,12 @@
+# README
+1. Клонировать:
+   `git clone https://github.com/agrum-vi/fruit_detect.git`
+2. Создать venv:
+   `python3.11 -m venv venv && source venv/bin/activate`
+3. Установить зависимости:
+   `pip install -r requirements.txt`
+4. Запустить:
+   `streamlit run main.py`
+
+Пояснительная записка (паспорт проекта): `docs/passport.pdf`
+
